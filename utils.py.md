@@ -1,1 +1,0 @@
-The purpose of utils.py is to compile all functions that may be used in more than one place that are smaller and don't have a specific reason to be anywhere else.
